@@ -1,0 +1,4 @@
+{
+  "command": "sh -c \"mise exec -- python /home/sandbox/backend/manage.py migrate --noinput && (mise exec -- python /home/sandbox/backend/manage.py runserver 0.0.0.0:8000 &) && exec npm run dev --prefix /home/sandbox/frontend\"",
+  "port": 4173
+}
